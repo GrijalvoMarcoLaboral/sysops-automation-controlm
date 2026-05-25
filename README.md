@@ -10,7 +10,7 @@ Este proyecto simula el comportamiento de un programador de tareas corporativo (
 ```markdown
 # 📊 SysOps Monitor - Script de Simulación de Mallas (Control-M)
 
-Este repositorio contiene un script en Bash diseñado para simular la ejecución de procesos (Jobs) dentro de una malla de producción, registrar eventos en un archivo de log local y emitir alertas al sistema syslog (`logger`) ante fallos críticos.
+Este repositorio contiene un script en Bash diseñado para simular la ejecución de profesos (Jobs) dentro de una malla de producción, registrar eventos en un archivo de log local y emitir alertas al sistema syslog (`logger`) ante fallos críticos.
 
 ## 🚀 Código del Script
 
